@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Hepsiburada Mobile Test Suite" verbose="2" parallel="methods" thread-count="1">
+
+    <parameter name="platform" value="Android"/>
+
+    <test name="Hepsiburada Mobile Tests">
+        <classes>
+            <class name="com.hepsiburada.runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>

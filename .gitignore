@@ -1,0 +1,21 @@
+# Build output
+target/
+logs/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+Reports/
+test-output/
+allure-results/
+
+# Screenshots
+target/screenshots/
